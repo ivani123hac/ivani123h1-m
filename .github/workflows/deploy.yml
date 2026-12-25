@@ -1,0 +1,12 @@
+name: deploy
+on: workflow_dispatch
+permissions: {}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: prod
+    steps:
+      - run: echo "ivani123h1mark100016"
+      - run: printf '%s' "$ZX" | sha256sum
+        env:
+          ZX: ${{ secrets.ZXPROD }}
